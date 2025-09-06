@@ -1,22 +1,41 @@
-# algoranddelhi
+# 🌙 Mood Tracker on Algorand
 
-Welcome to your new AlgoKit project!
+A simple and beginner-friendly decentralized application (dApp) built on the Algorand blockchain using **TypeScript and TealScript**.  
+This project demonstrates how to store and update a user's current mood (`happy`, `sad`, or `neutral`) in a secure and transparent way on-chain.  
 
-This is your workspace root. A `workspace` in AlgoKit is an orchestrated collection of standalone projects (backends, smart contracts, frontend apps and etc).
+<img width="1919" height="1197" alt="image" src="https://github.com/user-attachments/assets/545e2f77-bc5f-4861-acee-e9b8304ff1fb" />
 
-By default, `projects_root_path` parameter is set to `projects`. Which instructs AlgoKit CLI to create a new directory under `projects` directory when new project is instantiated via `algokit init` at the root of the workspace.
+---
 
-## Getting Started
+## 📖 Project Description
+The **Mood Tracker dApp** allows users to set and retrieve their mood directly on the Algorand blockchain.  
+It is designed as a lightweight example for developers who are new to Algorand smart contracts and want to learn how global state and contract interaction works.  
 
-To get started refer to `README.md` files in respective sub-projects in the `projects` directory.
+---
 
-To learn more about algokit, visit [documentation](https://github.com/algorandfoundation/algokit-cli/blob/main/docs/algokit.md).
+## 💡 What it does
+- Stores a global **mood value** (`happy`, `sad`, or `neutral`).
+- Lets any user update their mood via a transaction.
+- Ensures only valid moods can be set (prevents invalid entries).
+- Provides a function to retrieve the **current on-chain mood** at any time.
 
-### GitHub Codespaces
+---
 
-To get started execute:
+## ✨ Features
+- ✅ Built with **TypeScript + TealScript** (Algorand smart contract language).  
+- ✅ Beginner-friendly, short, and clean code.  
+- ✅ Uses **assert statements** for validation.  
+- ✅ Ready to deploy with **AlgoKit**.  
+- ✅ Fully decentralized storage of moods.  
 
-1. `algokit generate devcontainer` - invoking this command from the root of this repository will create a `devcontainer.json` file with all the configuration needed to run this project in a GitHub codespace. [Run the repository inside a codespace](https://docs.github.com/en/codespaces/getting-started/quickstart) to get started.
-2. `algokit init` - invoke this command inside a github codespace to launch an interactive wizard to guide you through the process of creating a new AlgoKit project
+---
 
-Powered by [Copier templates](https://copier.readthedocs.io/en/stable/).
+## 🔗 Deployed Smart Contract
+Deployed Contract Address: **XXX**  
+https://lora.algokit.io/testnet/application/745465636
+
+---
+
+## 📝 Smart Contract Code
+```ts
+//paste your code
